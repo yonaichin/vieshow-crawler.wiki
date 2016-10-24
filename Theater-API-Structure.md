@@ -4,11 +4,11 @@
     title: [
       {
         en: "(3D DIG) DOCTOR STRANGE",
-        'zh-tw': "(3D 數位) 奇異博士"
+        zh-tw: "(3D 數位) 奇異博士"
       }    
     ],
     rating: "G",
-    movieId: 'HO00005708',
+    movieId: "HO00005708",
     showtimesDay: [
       {
         day: "2016/10/25",
@@ -20,7 +20,6 @@
         ]
       }
     ]
-  },
-  //...
+  }
 ];
 ```
