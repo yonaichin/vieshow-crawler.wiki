@@ -1,4 +1,5 @@
-var theater = [
+```json
+[
   {
     title: [
       {
@@ -22,3 +23,4 @@ var theater = [
   },
   //...
 ];
+```
